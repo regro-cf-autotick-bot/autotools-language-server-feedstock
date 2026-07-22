@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.0.23
+  version: "0.1.2"
 
 package:
   name: autotools-language-server
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/autotools-language-server/autotools_language_server-${{ version }}.tar.gz
-  sha256: fab272a1e049f854541f43c486bc8f73b9bde6e483245245f9d19c5273481964
+  sha256: c1ab9d792561912a4f1d10ff7308f494237f960523fff8eafc2bbf78da958a3b
 
 build:
   number: 0
